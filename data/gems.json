@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-13T08:39:30Z",
+  "last_scan": "2026-12-14T03:48:55Z",
   "last_errors": [],
   "morning": {
     "at": "2026-12-13T08:39:30Z",
@@ -279,6 +279,13 @@
       "contract": "7Yym3dxozuAEHjMFUJhT2ezG6ENxfMWErz8fDy2YAxHA",
       "symbol": "PAYS",
       "reason": "lp not verified"
+    },
+    {
+      "at": "2026-12-14T03:48:55Z",
+      "chain": "solana",
+      "contract": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "symbol": "ZOGE",
+      "reason": "owner-changeable fees"
     }
   ],
   "reviewed": [
