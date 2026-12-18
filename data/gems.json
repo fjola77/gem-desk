@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-18T05:29:41Z",
+  "last_scan": "2026-12-18T15:03:45Z",
   "last_errors": [],
   "morning": {
     "at": "2026-12-13T08:39:30Z",
@@ -300,6 +300,13 @@
       "contract": "42cXQvAAr7hcPBPWAS4ocVtDyeJ4Fa6gRR2uG4gppump",
       "symbol": "TBB",
       "reason": "lp not locked or burned"
+    },
+    {
+      "at": "2026-12-18T15:03:45Z",
+      "chain": "solana",
+      "contract": "HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump",
+      "symbol": "SLUSH",
+      "reason": "lp not verified"
     }
   ],
   "reviewed": [
