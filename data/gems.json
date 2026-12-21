@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-20T23:37:27Z",
+  "last_scan": "2026-12-21T05:47:30Z",
   "last_errors": [],
   "morning": {
     "at": "2026-12-13T08:39:30Z",
@@ -314,6 +314,13 @@
       "contract": "BULLENxRbvuwjo4DLBKBbh23cNQ4ZbpDeQKuoVXL7exN",
       "symbol": "BULLEN",
       "reason": "lp not locked or burned"
+    },
+    {
+      "at": "2026-12-21T05:47:30Z",
+      "chain": "solana",
+      "contract": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "symbol": "ZOGE",
+      "reason": "owner-changeable fees"
     }
   ],
   "reviewed": [
