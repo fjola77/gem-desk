@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-24T11:35:04Z",
+  "last_scan": "2026-12-24T18:49:49Z",
   "last_errors": [],
   "morning": {
     "at": "2026-12-13T08:39:30Z",
@@ -377,6 +377,20 @@
       "contract": "0x0ca3c1E5F4760e5FBC6824300d5cBAB092A97777",
       "symbol": "\u4e2d\u6587\u5e01",
       "reason": "unverified"
+    },
+    {
+      "at": "2026-12-24T18:49:49Z",
+      "chain": "solana",
+      "contract": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
+      "symbol": "PIE",
+      "reason": "lp not locked or burned"
+    },
+    {
+      "at": "2026-12-24T18:49:49Z",
+      "chain": "solana",
+      "contract": "JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump",
+      "symbol": "MOOVEON",
+      "reason": "lp not verified"
     }
   ],
   "reviewed": [
