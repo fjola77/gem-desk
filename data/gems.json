@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-23T19:02:58Z",
+  "last_scan": "2026-12-24T00:26:28Z",
   "last_errors": [],
   "morning": {
     "at": "2026-12-13T08:39:30Z",
@@ -363,6 +363,13 @@
       "contract": "0x2294ebae59d9CedC196A1e50571e858939999999",
       "symbol": "DGK",
       "reason": "unverified"
+    },
+    {
+      "at": "2026-12-24T00:26:28Z",
+      "chain": "solana",
+      "contract": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
+      "symbol": "ODALL",
+      "reason": "owner-changeable fees"
     }
   ],
   "reviewed": [
