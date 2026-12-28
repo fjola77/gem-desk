@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-27T20:42:18Z",
+  "last_scan": "2026-12-28T06:46:26Z",
   "last_errors": [],
   "morning": {
     "at": "2026-12-13T08:39:30Z",
@@ -391,6 +391,13 @@
       "contract": "JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump",
       "symbol": "MOOVEON",
       "reason": "lp not verified"
+    },
+    {
+      "at": "2026-12-28T06:46:26Z",
+      "chain": "solana",
+      "contract": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "symbol": "ZOGE",
+      "reason": "owner-changeable fees"
     }
   ],
   "reviewed": [
